@@ -1,0 +1,55 @@
+
+.navi{
+    background-color: #244C40;
+    display:flex;
+    justify-content: space-around;
+    position:fixed;
+    left:0%;
+    right: 0%;
+    top:0%;
+    padding:14px;
+}
+.navi a{
+    display:flex;
+    color:#FFE4B5;a
+    justify-content: space-around;
+    text-decoration: none;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size:18px;
+}
+.navi a:hover{
+    text-decoration:underline;
+}
+.foot{
+    background-color: #244C40;
+    padding-bottom:0%;
+    text-align:center;
+    position:fixed;
+    color:#b39355;
+    left:0%;
+    bottom:0%;
+    right:0%;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size:14px;
+}
+.body{
+    background-image:url(restaurant-interior.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    padding-top: 5%;
+    color: #FFF0D0;
+    font-family: 'Palatino Linotype', serif;
+    font-size:50px;
+    font-weight:bold;
+}
+h2{
+    color:#d6d3ce;
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Palatino Linotype', serif;
+    font-size:3.5em;
+    font-weight:normal;
+}

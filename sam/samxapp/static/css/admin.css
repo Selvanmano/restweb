@@ -1,0 +1,82 @@
+
+.navi{
+    background-color: #183D32;
+    display:flex;
+    justify-content: space-around;
+    position:fixed;
+    left:0%;
+    right: 0%;
+    top:0%;
+    padding:12px;
+}
+.navi a{
+    display:flex;
+    color:#F5D7A1;
+    justify-content: space-around;
+    text-decoration: none;
+    font-family: 'Georgia', serif;
+    font-size:17px;
+}
+.navi a:hover{
+    text-decoration:underline;
+}
+.body{
+    background-image:url(restaurant-interior.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    padding-top: 5%;
+    color: #F5E6CA;
+    font-family: 'Georgia', serif;
+    font-size:45px;
+    font-weight:bold;
+}
+.foot{
+    background-color: #183D32;
+    padding-bottom:1%;
+    text-align:center;
+    position:fixed;
+    color:#F5D7A1;
+    left:0%;
+    bottom:0%;
+    right:0%;
+    font-family: 'Georgia', serif;
+    font-size:16px;
+}
+.cards {
+    display: flex;
+    gap: 5px;
+    justify-content: space-around;
+    margin-top: 100px;
+    flex-wrap: wrap;       
+}
+
+.card {            
+    display: flex;
+    flex-direction: column;     
+    align-items: center;
+    padding: 50px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 500px;
+    image-size: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #ffffff;
+    font-family: 'Georgia', serif;
+    font-size: 5em;
+    font-weight:bold;
+}
+
+.card p {
+    color: #e4dede;
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+}
