@@ -480,11 +480,10 @@ h1{
 
 
 ## OUTPUT:
-![alt text](<Screenshot (86).png>)
- ![alt text](<Screenshot (85).png>) 
- ![alt text](<Screenshot (84).png>) 
  ![alt text](<Screenshot (83).png>)
-
+ ![alt text](<Screenshot (84).png>) 
+ ![alt text](<Screenshot (85).png>) 
+ ![alt text](<Screenshot (86).png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
