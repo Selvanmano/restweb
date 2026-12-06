@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:
+## Date:06.12.26
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -476,7 +476,7 @@ h1{
     font-family: 'Georgia', serif;
     font-size: 3em;
 }
-```c
+```
 
 
 ## OUTPUT:
